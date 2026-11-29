@@ -1,0 +1,15 @@
+{
+ "claims": {
+  "0x400815b954c964c3bc356e5541301d957d417ec9": {
+   "amount": 1000000,
+   "count": 1,
+   "proof": []
+  }
+ },
+ "day": "11-30",
+ "dayId": 20261130,
+ "root": "0x6821c2c1f858313843dff75129d1c720039ac0c8b84ddee1f3df9d43a314d756",
+ "total": 1000000,
+ "totalPieces": 1,
+ "unit": 1000000
+}
